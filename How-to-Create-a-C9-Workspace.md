@@ -1,0 +1,1 @@
+This is a wiki page explaining how to create a C9 workspace from the file we have versioned here on github.
